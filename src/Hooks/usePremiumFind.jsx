@@ -7,7 +7,7 @@ const usePremiumFind = () => {
     const { User } = useAuth();
 
     const { data: PremiumUser, isLoading, isError, error } = useQuery({
-        enabled: !!User?.email, // only run when email is not empty
+        enabled: !!User?.email, 
         queryKey: ['userByEmail', User?.email],
         queryFn: async () => {
             const res = await axiosSecure.get(`/users/premium-check?email=${User?.email}`);

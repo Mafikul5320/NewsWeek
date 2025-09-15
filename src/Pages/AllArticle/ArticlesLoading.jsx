@@ -7,7 +7,7 @@ const ArticlesLoading = () => {
  <div className="rounded-2xl overflow-hidden shadow-lg h-full bg-white border border-slate-200">
       {/* Image with overlay */}
       <div className="relative">
-        <Skeleton height={192} /> {/* h-48 image placeholder */}
+        <Skeleton height={192} /> 
         <div className="absolute top-2 right-2">
           <Skeleton height={24} width={70} borderRadius={20} />
         </div>

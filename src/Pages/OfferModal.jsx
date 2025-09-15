@@ -8,9 +8,9 @@ const OfferModal = () => {
     useEffect(() => {
         const timer = setTimeout(() => {
             setShowModal(true);
-        }, 10000); // Show modal after 10 seconds
+        }, 10000); 
 
-        return () => clearTimeout(timer); // Clean up on unmount
+        return () => clearTimeout(timer); 
     }, []);
 
     const handleSubscribe = () => {
@@ -20,7 +20,7 @@ const OfferModal = () => {
 
     return (
         <div>
-            {/* Modal */}
+            
 {showModal && (
         <div className="fixed inset-0 z-50 bg-black/35 bg-opacity-40 flex justify-center items-center">
           <div className="bg-white rounded-2xl shadow-2xl max-w-md w-full p-6 sm:p-8 text-center animate-fade-in-up relative">
